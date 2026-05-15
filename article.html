@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Single article page for AXON HUB with reading progress, related posts, and sharing." />
+  <title>Featured Article | AXON HUB</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="read-progress"></div>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="logo-wrap">
+        <a class="brand" href="index.html">AXON<span>HUB</span></a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">🌗</button>
+        <button class="menu-toggle" aria-label="Open menu">☰</button>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="search-bar">
+        <input id="searchInput" type="search" placeholder="Search" aria-label="Search" />
+        <button id="searchBtn">Search</button>
+      </div>
+    </header>
+    <main>
+      <section class="glass-card article-header">
+        <span class="eyebrow">Featured Story</span>
+        <h1>AI tools explained for modern work and creative teams</h1>
+        <div class="article-meta">
+          <span>March 20, 2026</span>
+          <span>Estimated 6 min read</span>
+          <span>Tech Articles</span>
+        </div>
+      </section>
+
+      <section class="glass-card article-content">
+        <img src="https://images.unsplash.com/photo-1519455953755-af066f52f1dd?auto=format&fit=crop&w=1200&q=80" alt="Featured article image" loading="lazy" />
+        <p>AXON HUB presents a premium guide to the latest AI tools shaping workflows around the world. This article blends Sinhala and English language examples for a global audience.</p>
+        <h2>Why AI tools matter</h2>
+        <p>From productivity automation to creative editing, the right AI tool can transform how teams work together. Our goal is to help readers choose tools that feel modern and useful.</p>
+        <h3>Top AI categories</h3>
+        <ul>
+          <li>Content generation and copy enhancement</li>
+          <li>Video and image creation</li>
+          <li>Data insights and automation</li>
+        </ul>
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="AI workflow" loading="lazy" />
+        <p>සිංහලෙන් කියනවා නම්, මෙවැනි AI මෙවලම් ඔබට වේගවත් වැඩ කිරීම සහ දකුණු තීරණ ගැනීමට උපකාරී වෙයි.</p>
+        <div class="tags">
+          <a href="categories.html" target="_blank">#AI Tools Explained</a>
+          <a href="categories.html" target="_blank">#Tech</a>
+          <a href="categories.html" target="_blank">#Productivity</a>
+        </div>
+        <div class="share-actions">
+          <a href="#" target="_blank">Share on Twitter</a>
+          <a href="#" target="_blank">Share on LinkedIn</a>
+          <a href="#" target="_blank">Copy link</a>
+        </div>
+      </section>
+
+      <section class="glass-card related-posts">
+        <h2>Related posts</h2>
+        <ul class="post-list">
+          <li><a href="article.html" target="_blank">Gaming guides for the latest titles</a></li>
+          <li><a href="article.html" target="_blank">Movie review: Best releases this month</a></li>
+          <li><a href="article.html" target="_blank">Recipes for quick weekday dinners</a></li>
+        </ul>
+      </section>
+
+      <section class="glass-card comment-section">
+        <h2>Comments</h2>
+        <form id="commentForm">
+          <label>
+            Name
+            <input type="text" placeholder="Your name" required />
+          </label>
+          <label>
+            Comment
+            <textarea rows="5" placeholder="Share your thoughts" required></textarea>
+          </label>
+          <button type="submit">Post comment</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">AXON<span>HUB</span></a>
+        <p>Premium global news, reviews and guides for everyone.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Site</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms & Conditions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="search.html">Search</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <ul class="social-links">
+            <li><a href="#" target="_blank">Twitter</a></li>
+            <li><a href="#" target="_blank">Instagram</a></li>
+            <li><a href="#" target="_blank">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>© 2026 AXON HUB. Designed for a fast, premium reading experience.</p>
+      </div>
+    </footer>
+    <button id="backTopBtn" class="back-to-top" aria-label="Back to top">↑</button>
+    <div id="toast" class="toast hidden"></div>
+  </div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

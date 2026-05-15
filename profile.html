@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AXON HUB user profile page with modern analytics and saved reads." />
+  <title>Profile | AXON HUB</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="logo-wrap">
+        <a class="brand" href="index.html">AXON<span>HUB</span></a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">🌗</button>
+        <button class="menu-toggle" aria-label="Open menu">☰</button>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="search-bar">
+        <input id="searchInput" type="search" placeholder="Search" aria-label="Search" />
+        <button id="searchBtn">Search</button>
+      </div>
+    </header>
+    <main>
+      <section class="glass-card article-header">
+        <h1>User Profile</h1>
+        <p>Dashboard style profile page with reading stats, saved items, and quick access to favorites.</p>
+      </section>
+
+      <section class="glass-card article-content">
+        <div class="section-title">
+          <h2>Reading summary</h2>
+        </div>
+        <div class="featured-sections">
+          <div class="section-card">
+            <h3>Saved stories</h3>
+            <p>4 articles bookmarked for later reading.</p>
+          </div>
+          <div class="section-card">
+            <h3>Trending topics</h3>
+            <p>Tech, AI Tools, Gaming, and Movie Reviews are currently most popular.</p>
+          </div>
+          <div class="section-card">
+            <h3>Profile actions</h3>
+            <p>Manage notifications, reading preferences, and saved searches from one place.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="glass-card related-posts">
+        <h2>Bookmarks</h2>
+        <ul class="post-list">
+          <li><a href="article.html" target="_blank">AI tools explained for modern work</a></li>
+          <li><a href="article.html" target="_blank">Gaming guides for power users</a></li>
+          <li><a href="article.html" target="_blank">Movie review highlights this season</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">AXON<span>HUB</span></a>
+        <p>Premium global news, reviews and guides for everyone.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Site</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms & Conditions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="search.html">Search</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <ul class="social-links">
+            <li><a href="#" target="_blank">Twitter</a></li>
+            <li><a href="#" target="_blank">Instagram</a></li>
+            <li><a href="#" target="_blank">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>© 2026 AXON HUB. Designed for a fast, premium reading experience.</p>
+      </div>
+    </footer>
+    <button id="backTopBtn" class="back-to-top" aria-label="Back to top">↑</button>
+    <div id="toast" class="toast hidden"></div>
+  </div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

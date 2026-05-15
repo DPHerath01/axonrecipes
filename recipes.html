@@ -1,0 +1,240 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AXON RECIPES recipe collection with category filters, search, and premium cooking cards." />
+  <meta name="keywords" content="recipes, Sri Lankan food, desserts, healthy meals, seafood, chicken recipes" />
+  <meta name="author" content="AXON RECIPES" />
+  <title>Recipes | AXON RECIPES</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" target="_blank" rel="noopener noreferrer">AXON<span>RECIPES</span></a>
+        <div class="header-actions">
+          <input id="searchInput" type="search" placeholder="Search recipes" aria-label="Search recipes" class="search-input" />
+          <button id="themeToggle" class="icon-button" aria-label="Toggle theme">🌗</button>
+          <button id="menuToggle" class="icon-button mobile-only" aria-label="Open menu">☰</button>
+        </div>
+      </div>
+      <nav id="mainNav" class="nav-bar">
+        <a href="index.html" target="_blank" rel="noopener noreferrer">Home</a>
+        <a href="recipes.html" target="_blank" rel="noopener noreferrer">Recipes</a>
+        <a href="about.html" target="_blank" rel="noopener noreferrer">About Us</a>
+        <a href="contact.html" target="_blank" rel="noopener noreferrer">Contact</a>
+        <a href="privacy.html" target="_blank" rel="noopener noreferrer">Privacy</a>
+        <a href="terms.html" target="_blank" rel="noopener noreferrer">Terms</a>
+        <a href="disclaimer.html" target="_blank" rel="noopener noreferrer">Disclaimer</a>
+      </nav>
+      <div id="mobileMenu" class="mobile-menu hidden">
+        <a href="index.html" target="_blank" rel="noopener noreferrer">Home</a>
+        <a href="recipes.html" target="_blank" rel="noopener noreferrer">Recipes</a>
+        <a href="about.html" target="_blank" rel="noopener noreferrer">About Us</a>
+        <a href="contact.html" target="_blank" rel="noopener noreferrer">Contact</a>
+        <a href="privacy.html" target="_blank" rel="noopener noreferrer">Privacy</a>
+        <a href="terms.html" target="_blank" rel="noopener noreferrer">Terms</a>
+        <a href="disclaimer.html" target="_blank" rel="noopener noreferrer">Disclaimer</a>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="section-panel hero-panel">
+        <div>
+          <span class="eyebrow">Recipe Collection</span>
+          <h1>Find your next delicious meal</h1>
+          <p>Search by recipe name, category, cooking time and difficulty. Discover the best Sri Lankan, seafood, cake, and healthy recipes.</p>
+        </div>
+      </section>
+
+      <section class="filter-panel">
+        <div>
+          <p class="eyebrow">Filter categories</p>
+          <div id="categoryFilters" class="filter-grid">
+            <button class="filter-pill active" data-filter="all">All</button>
+            <button class="filter-pill" data-filter="Sri Lankan Food">Sri Lankan Food</button>
+            <button class="filter-pill" data-filter="Rice">Rice</button>
+            <button class="filter-pill" data-filter="Curry">Curry</button>
+            <button class="filter-pill" data-filter="Desserts">Desserts</button>
+            <button class="filter-pill" data-filter="Drinks">Drinks</button>
+            <button class="filter-pill" data-filter="Cakes">Cakes</button>
+            <button class="filter-pill" data-filter="Healthy Food">Healthy Food</button>
+            <button class="filter-pill" data-filter="Fast Food">Fast Food</button>
+            <button class="filter-pill" data-filter="Seafood">Seafood</button>
+            <button class="filter-pill" data-filter="Chicken Recipes">Chicken Recipes</button>
+            <button class="filter-pill" data-filter="Vegetarian">Vegetarian</button>
+            <button class="filter-pill" data-filter="Street Food">Street Food</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-panel">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Recipe cards</p>
+            <h2>Popular cooking ideas</h2>
+          </div>
+        </div>
+        <div id="recipeGrid" class="grid cards-grid">
+          <article class="recipe-card" data-category="Sri Lankan Food" data-title="Kottu Roti" data-meta="40 min Medium">
+            <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=900&q=80" alt="Kottu Roti" loading="lazy" />
+            <div class="card-body">
+              <span class="category-badge">Sri Lankan Food</span>
+              <h3>Kottu Roti with Spiced Vegetables</h3>
+              <p>Savory street-style roti stir fry with rich flavor and crisp textures.</p>
+              <div class="card-meta">
+                <span>40 min</span>
+                <span>Medium</span>
+                <span>★★★★☆</span>
+              </div>
+              <a class="button button-tertiary" href="recipe-details.html" target="_blank" rel="noopener noreferrer">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="Desserts" data-title="Mango Cakes" data-meta="50 min Easy">
+            <img src="https://images.unsplash.com/photo-1517686469429-8c5d2fb7c9f4?auto=format&fit=crop&w=900&q=80" alt="Mango cake" loading="lazy" />
+            <div class="card-body">
+              <span class="category-badge">Desserts</span>
+              <h3>Light Mango Cream Cake</h3>
+              <p>Moist sponge cake layered with fresh mango and whipped cream.</p>
+              <div class="card-meta">
+                <span>50 min</span>
+                <span>Easy</span>
+                <span>★★★★★</span>
+              </div>
+              <a class="button button-tertiary" href="recipe-details.html" target="_blank" rel="noopener noreferrer">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="Drinks" data-title="Spiced Tea" data-meta="15 min Easy">
+            <img src="https://images.unsplash.com/photo-1514516875921-1e4955db8b2c?auto=format&fit=crop&w=900&q=80" alt="Spiced tea" loading="lazy" />
+            <div class="card-body">
+              <span class="category-badge">Drinks</span>
+              <h3>Cardamom Spiced Tea</h3>
+              <p>Warm cup of tea infused with aromatic spices and cream.</p>
+              <div class="card-meta">
+                <span>15 min</span>
+                <span>Easy</span>
+                <span>★★★★☆</span>
+              </div>
+              <a class="button button-tertiary" href="recipe-details.html" target="_blank" rel="noopener noreferrer">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="Curry" data-title="Fish Curry" data-meta="55 min Medium">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80" alt="Fish curry" loading="lazy" />
+            <div class="card-body">
+              <span class="category-badge">Curry</span>
+              <h3>Rich Fish Curry with Coconut</h3>
+              <p>Traditional seafood curry with fragrant coconut and spices.</p>
+              <div class="card-meta">
+                <span>55 min</span>
+                <span>Medium</span>
+                <span>★★★★☆</span>
+              </div>
+              <a class="button button-tertiary" href="recipe-details.html" target="_blank" rel="noopener noreferrer">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="Healthy Food" data-title="Avocado Salad" data-meta="20 min Easy">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80" alt="Avocado salad" loading="lazy" />
+            <div class="card-body">
+              <span class="category-badge">Healthy Food</span>
+              <h3>Avocado Green Salad</h3>
+              <p>Fresh vegetables tossed with creamy avocado and lemon dressing.</p>
+              <div class="card-meta">
+                <span>20 min</span>
+                <span>Easy</span>
+                <span>★★★★☆</span>
+              </div>
+              <a class="button button-tertiary" href="recipe-details.html" target="_blank" rel="noopener noreferrer">View Recipe</a>
+            </div>
+          </article>
+          <article class="recipe-card" data-category="Seafood" data-title="Shrimp Skewers" data-meta="35 min Medium">
+            <img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=900&q=80" alt="Shrimp skewers" loading="lazy" />
+            <div class="card-body">
+              <span class="category-badge">Seafood</span>
+              <h3>Garlic Shrimp Skewers</h3>
+              <p>Grilled shrimp with zesty garlic butter and herbs.</p>
+              <div class="card-meta">
+                <span>35 min</span>
+                <span>Medium</span>
+                <span>★★★★★</span>
+              </div>
+              <a class="button button-tertiary" href="recipe-details.html" target="_blank" rel="noopener noreferrer">View Recipe</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-panel slider-section">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Recipe Slider</p>
+            <h2>Featured chef favorites</h2>
+          </div>
+          <div class="slider-controls">
+            <button id="sliderPrev" class="icon-pill">Prev</button>
+            <button id="sliderNext" class="icon-pill">Next</button>
+          </div>
+        </div>
+        <div class="slider-wrap">
+          <article class="slider-card" data-slide="0">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80" alt="Grilled chicken" loading="lazy" />
+            <div>
+              <span class="category-badge">Chicken Recipes</span>
+              <h3>Honey Glazed Chicken Tray Bake</h3>
+              <p>Sweet and savory chicken with root vegetables and crisp skin.</p>
+              <a href="recipe-details.html" target="_blank" rel="noopener noreferrer" class="read-more">View Recipe</a>
+            </div>
+          </article>
+          <article class="slider-card" data-slide="1">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80" alt="Curry bowl" loading="lazy" />
+            <div>
+              <span class="category-badge">Curry</span>
+              <h3>Homestyle Chicken Curry</h3>
+              <p>Warm curry with coconut, cinnamon and vibrant spices.</p>
+              <a href="recipe-details.html" target="_blank" rel="noopener noreferrer" class="read-more">View Recipe</a>
+            </div>
+          </article>
+          <article class="slider-card" data-slide="2">
+            <img src="https://images.unsplash.com/photo-1473093226795-af9932fe5856?auto=format&fit=crop&w=1200&q=80" alt="Dessert bowl" loading="lazy" />
+            <div>
+              <span class="category-badge">Desserts</span>
+              <h3>Passion Fruit Cheesecake Cup</h3>
+              <p>Rich cheesecake layered with tropical passion fruit.</p>
+              <a href="recipe-details.html" target="_blank" rel="noopener noreferrer" class="read-more">View Recipe</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-panel">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" target="_blank" rel="noopener noreferrer">AXON<span>RECIPES</span></a>
+          <p>All cooking content focused on recipes, meals, and food categories.</p>
+        </div>
+        <div class="footer-links">
+          <a href="about.html" target="_blank" rel="noopener noreferrer">About Us</a>
+          <a href="contact.html" target="_blank" rel="noopener noreferrer">Contact</a>
+          <a href="privacy.html" target="_blank" rel="noopener noreferrer">Privacy</a>
+        </div>
+        <div class="footer-links">
+          <a href="terms.html" target="_blank" rel="noopener noreferrer">Terms</a>
+          <a href="disclaimer.html" target="_blank" rel="noopener noreferrer">Disclaimer</a>
+          <a href="recipes.html" target="_blank" rel="noopener noreferrer">Recipes</a>
+        </div>
+      </div>
+      <p class="footer-copy">© 2026 AXON RECIPES. Recipe links open in a new tab.</p>
+    </footer>
+
+    <button id="backToTop" class="back-to-top hidden" aria-label="Back to top">↑</button>
+    <div id="toast" class="toast hidden"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

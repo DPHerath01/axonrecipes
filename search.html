@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Search results page for AXON HUB with article previews and filters." />
+  <title>Search Results | AXON HUB</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="logo-wrap">
+        <a class="brand" href="index.html">AXON<span>HUB</span></a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle dark mode">🌗</button>
+        <button class="menu-toggle" aria-label="Open menu">☰</button>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="search-bar">
+        <input id="searchInput" type="search" placeholder="Search" aria-label="Search" />
+        <button id="searchBtn">Search</button>
+      </div>
+    </header>
+    <main>
+      <section class="glass-card article-header">
+        <h1 id="searchQuery">Search results</h1>
+        <p>Find articles, guides, reviews and tools across AXON HUB.</p>
+      </section>
+
+      <section class="glass-card article-content">
+        <div class="post-grid">
+          <article class="post-card">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Search result 1" loading="lazy" />
+            <div class="post-copy">
+              <span class="post-category">Tech Articles</span>
+              <h3>How to build a fast global blog with premium design.</h3>
+              <p>Learn the best practices for responsive content, SEO, and AdSense-ready layouts.</p>
+              <a class="post-link" href="article.html" target="_blank">Read article</a>
+            </div>
+          </article>
+          <article class="post-card">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=80" alt="Search result 2" loading="lazy" />
+            <div class="post-copy">
+              <span class="post-category">Gaming Guides</span>
+              <h3>Level up with the newest gameplay strategies.</h3>
+              <p>Insights from top players and Sinhala-friendly guides for every skill level.</p>
+              <a class="post-link" href="article.html" target="_blank">Read article</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">AXON<span>HUB</span></a>
+        <p>Premium global news, reviews and guides for everyone.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Site</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms & Conditions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="disclaimer.html">Disclaimer</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Follow</h4>
+          <ul class="social-links">
+            <li><a href="#" target="_blank">Twitter</a></li>
+            <li><a href="#" target="_blank">Instagram</a></li>
+            <li><a href="#" target="_blank">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copy">
+        <p>© 2026 AXON HUB. Designed for a fast, premium reading experience.</p>
+      </div>
+    </footer>
+    <button id="backTopBtn" class="back-to-top" aria-label="Back to top">↑</button>
+    <div id="toast" class="toast hidden"></div>
+  </div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
